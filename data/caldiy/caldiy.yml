@@ -1,0 +1,53 @@
+name: Cal.diy
+description: Cal.diy is the community edition of Cal.com for personal
+  self-hosting, featuring calendar sync, video conferencing, payment support,
+  and a REST API. Licensed under MIT, it offers a self-hosted alternative to
+  Cal.com with no vendor lock-in. Open-source scheduling platform with 50,454
+  stars on GitHub.
+source_url: https://cal.com/
+category: Open-Source & Self-Hosted
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cal.diy is the community edition of Cal.com designed for personal
+  self-hosting. It is an open-source scheduling platform that allows users to
+  host their own booking page without relying on a vendor-hosted service.
+
+
+  ## Features
+
+
+  - Calendar sync
+
+  - Video conferencing integration
+
+  - Payment support
+
+  - REST API
+
+  - Self-hosted deployment
+
+  - MIT licensed
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license. Self-hosted, so no monthly
+  subscription fees.
+
+
+  ## Deployment
+
+
+  Self-hosted
+brand: Cal.com
+brand_logo_url: https://cal.com/favicon.svg
+images: []
+updated_at: 2026-11-29 02:47

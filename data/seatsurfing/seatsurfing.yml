@@ -1,0 +1,59 @@
+name: Seatsurfing
+description: Seatsurfing is a web-based application for booking seats, desks,
+  and rooms for offices. It is released under the GPL-3.0 license with Docker
+  support and designed for workplace resource reservation management.
+source_url: https://seatsurfing.com/
+category: Open-Source & Self-Hosted
+tags:
+  - Open Source
+  - Self-Hosted
+  - GPL-3.0
+  - Desk Booking
+  - Room Reservation
+featured: false
+markdown: >-
+  # Seatsurfing
+
+
+  ## Overview
+
+
+  Seatsurfing is an open-source web application for booking seats, desks, and
+  rooms in office environments.
+
+
+  ## Features
+
+
+  - Seat booking
+
+  - Desk reservation
+
+  - Room booking
+
+  - Office resource management
+
+
+  ## Technology
+
+
+  - Container: Docker
+
+  - License: GPL-3.0
+
+  - Repository: https://github.com/seatsurfing/seatsurfing
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## Pricing
+
+
+  Free and open-source under GPL-3.0.
+brand: Seatsurfing
+images: []
+updated_at: 2026-11-29 02:47

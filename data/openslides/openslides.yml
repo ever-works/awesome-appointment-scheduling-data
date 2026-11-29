@@ -1,0 +1,63 @@
+name: OpenSlides
+description: OpenSlides is a presentation and assembly system for managing and
+  projecting agenda, motions, and elections of an assembly. It supports
+  conference management and booking and scheduling workflows, released under the
+  MIT license with Docker support.
+source_url: https://www.openslides.com/
+category: Open-Source & Self-Hosted
+tags:
+  - Open Source
+  - Self-Hosted
+  - MIT
+  - Conference Management
+  - Assembly System
+featured: false
+markdown: >-
+  # OpenSlides
+
+
+  ## Overview
+
+
+  OpenSlides is an open-source presentation and assembly system designed for
+  managing and projecting agenda items, motions, and elections during assemblies
+  and conferences.
+
+
+  ## Features
+
+
+  - Agenda management
+
+  - Motion and election management
+
+  - Projection system for assemblies
+
+  - Conference management support
+
+  - Booking and scheduling capabilities
+
+
+  ## Technology
+
+
+  - Container: Docker
+
+  - License: MIT
+
+  - Repository: https://github.com/OpenSlides/OpenSlides
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## Pricing
+
+
+  Free and open-source under MIT license.
+brand: OpenSlides
+images: []
+updated_at: 2026-11-29 02:47

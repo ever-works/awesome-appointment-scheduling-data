@@ -1,0 +1,64 @@
+name: Chobble Tickets
+description: Chobble Tickets is an event ticketing platform with QR check-in and
+  encrypted attendee records. The complete product is AGPL-3.0 licensed with no
+  open core and no branding requirement, running as an edge script without an
+  always-on server, positioning it as an Eventbrite alternative.
+source_url: https://chobble.io/
+category: Open-Source & Self-Hosted
+tags:
+  - Open Source
+  - Self-Hosted
+  - AGPL-3.0
+  - Event Ticketing
+  - QR Check-in
+featured: false
+markdown: >-
+  # Chobble Tickets
+
+
+  ## Overview
+
+
+  Chobble Tickets is an event ticketing solution featuring QR check-in and
+  encrypted attendee records. It serves as an alternative to Eventbrite.
+
+
+  ## Features
+
+
+  - Event ticketing with QR check-in
+
+  - Encrypted attendee records
+
+  - Edge script deployment (no always-on server required)
+
+  - No open core
+
+  - No branding requirement
+
+
+  ## Technology
+
+
+  - Runtime: Deno
+
+  - Container: Docker
+
+  - License: AGPL-3.0
+
+  - Repository: https://github.com/chobble/tickets
+
+
+  ## Deployment
+
+
+  Self-hosted / Edge deployment
+
+
+  ## Pricing
+
+
+  Free and open-source under AGPL-3.0.
+brand: Chobble
+images: []
+updated_at: 2026-11-29 02:47

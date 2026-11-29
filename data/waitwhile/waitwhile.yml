@@ -1,0 +1,50 @@
+name: Waitwhile
+description: Waitwhile is an appointment scheduling and waitlist management app
+  with a Kanban-esque dashboard and streamlined calendar view. It is
+  user-friendly for managing bookings, waitlists, and resources, though it lacks
+  calendar sync and payment processing. Suitable for businesses with a physical
+  location and waitlist needs.
+source_url: https://www.waitwhile.com/
+category: Service Booking Systems
+tags:
+  - Paid
+  - Waitlist
+  - Resource Management
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Waitwhile is an appointment scheduling product focused on managing bookings,
+  waitlists, and resources for businesses with a physical location.
+
+
+  ## Key Features
+
+
+  - Appointment scheduling
+
+  - Waitlist management
+
+  - Resource management
+
+  - Kanban-esque dashboard
+
+  - Streamlined calendar view
+
+
+  ## Limitations
+
+
+  - No calendar sync
+
+  - No payment processing
+
+
+  ## Pricing
+
+
+  Pricing details not specified in the source.
+brand: Waitwhile
+images: []
+updated_at: 2026-11-29 02:47

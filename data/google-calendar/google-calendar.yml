@@ -1,0 +1,45 @@
+name: Google Calendar
+description: Google's free cross-platform calendar service for scheduling
+  events, integrating with other Google services, supporting collaborative
+  features and event notifications.
+source_url: https://calendar.google.com/
+category: Scheduling Links
+tags:
+  - Free Plan
+  - Calendar Sync
+  - Cross-Platform
+  - Google Ecosystem
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Google Calendar is a free, cross-platform calendar and scheduling service by
+  Google for individuals and organizations.
+
+
+  ## Key Features
+
+
+  - Cross-platform accessibility (web, mobile, desktop)
+
+  - Integration with other Google services (Gmail, Meet, Drive)
+
+  - Collaborative features (shared calendars, event guests)
+
+  - Event notifications and reminders
+
+
+  ## Pricing Model
+
+
+  Free for personal Google accounts; included in paid Google Workspace plans for
+  business use.
+
+
+  ## Deployment
+
+
+  Cloud.
+brand: Google
+updated_at: 2026-11-29 02:47

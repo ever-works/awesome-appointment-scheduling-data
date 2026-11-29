@@ -1,0 +1,61 @@
+name: Rallly
+description: Rallly is an open-source polling tool for voting on dates and
+  times, serving as an alternative to Doodle. It is built with Node.js and
+  Docker, released under the AGPL-3.0 license, and supports self-hosted
+  deployment.
+source_url: https://rallly.co/
+category: Open-Source & Self-Hosted
+tags:
+  - Open Source
+  - Self-Hosted
+  - AGPL-3.0
+  - Date Polling
+  - Doodle Alternative
+featured: false
+markdown: >-
+  # Rallly
+
+
+  ## Overview
+
+
+  Rallly is an open-source date and time polling application that allows users
+  to create polls for voting on meeting dates and times. It is an alternative to
+  Doodle.
+
+
+  ## Features
+
+
+  - Create polls to vote on dates and times
+
+  - Alternative to Doodle
+
+  - Self-hosted deployment
+
+
+  ## Technology
+
+
+  - Language: Node.js
+
+  - Container: Docker
+
+  - License: AGPL-3.0
+
+  - Repository: https://github.com/rallly/rallly
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## Pricing
+
+
+  Free and open-source under AGPL-3.0.
+brand: Rallly
+images: []
+updated_at: 2026-11-29 02:47

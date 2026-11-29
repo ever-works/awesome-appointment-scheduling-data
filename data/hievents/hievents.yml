@@ -1,0 +1,53 @@
+name: Hi.Events
+description: Hi.Events is a comprehensive open-source platform for event
+  management and online ticket sales, offering features like QR code check-in,
+  custom ticket types, and embeddable widgets. Licensed under AGPL-3.0 with
+  4,205 stars on GitHub, it provides self-hostable event ticketing without
+  per-ticket platform fees.
+source_url: https://hi.events/
+category: Open-Source & Self-Hosted
+tags:
+  - Open Source
+  - Self-Hosted
+  - Event Ticketing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hi.Events is an open-source event management and online ticket sales platform.
+  It enables users to sell tickets for events, conferences, and exhibitions with
+  self-hosted deployment options.
+
+
+  ## Features
+
+
+  - QR code check-in
+
+  - Custom ticket types
+
+  - Embeddable widgets
+
+  - Event ticketing and sales
+
+  - Self-hostable deployment
+
+  - AGPL-3.0 licensed
+
+
+  ## Pricing
+
+
+  Free and open-source under the AGPL-3.0 license. Self-hosted, with no
+  per-ticket platform fees.
+
+
+  ## Deployment
+
+
+  Self-hosted
+brand: Hi.Events
+brand_logo_url: https://hi.events/favicon.svg
+images: []
+updated_at: 2026-11-29 02:47
