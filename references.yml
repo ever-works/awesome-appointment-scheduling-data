@@ -1,14 +1,66 @@
-- url: "https://zapier.com/blog/best-appointment-scheduling-apps/"
-  title: "Zapier — The 5 best appointment schedulers and booking apps in 2026"
-- url: "https://www.softwaresuggest.com/appointment-scheduling-software"
-  title: "SoftwareSuggest — Appointment Scheduling Software"
-- url: "https://www.saashub.com/best-calendar-and-scheduling-software"
-  title: "SaaSHub — Calendar And Scheduling"
-- url: "https://openalternative.co/categories/business-software/scheduling-event-management"
-  title: "OpenAlternative — Scheduling & Event Management"
-- url: "https://www.opensourcealternative.to/category/scheduling"
-  title: "OpenSourceAlternative.to — Scheduling"
-- url: "https://awesome-selfhosted.net/tags/booking-and-scheduling.html"
-  title: "awesome-selfhosted — Booking and Scheduling"
-- url: "https://github.com/topics/scheduling"
-  title: "GitHub topic — `scheduling` (5,097 repos)"
+- url: https://awesome-selfhosted.net/tags/booking-and-scheduling.html
+  normalized_url: https://awesome-selfhosted.net/tags/booking-and-scheduling.html
+  first_seen_at: 2026-11-29T02:45:22.393Z
+  last_attempted_at: 2026-11-29T02:45:22.393Z
+  last_success_at: 2026-11-29T02:45:22.393Z
+  status: success
+  items_created: 7
+  pipeline: agent-pipeline
+- url: https://github.com/topics/scheduling
+  normalized_url: https://github.com/topics/scheduling
+  first_seen_at: 2026-11-29T02:46:22.038Z
+  last_attempted_at: 2026-11-29T02:46:22.038Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://github.com/topics/scheduling"
+- url: https://openalternative.co/categories/business-software/scheduling-event-management
+  normalized_url: https://openalternative.co/categories/business-software/scheduling-event-management
+  first_seen_at: 2026-11-29T02:44:00.242Z
+  last_attempted_at: 2026-11-29T02:44:00.242Z
+  last_success_at: 2026-11-29T02:44:00.242Z
+  status: success
+  items_created: 2
+  pipeline: agent-pipeline
+- url: https://www.opensourcealternative.to/category/scheduling
+  normalized_url: https://www.opensourcealternative.to/category/scheduling
+  first_seen_at: 2026-11-29T02:44:34.556Z
+  last_attempted_at: 2026-11-29T02:44:34.556Z
+  last_success_at: 2026-11-29T02:44:34.556Z
+  status: success
+  items_created: 1
+  pipeline: agent-pipeline
+- url: https://www.saashub.com/best-calendar-and-scheduling-software
+  normalized_url: https://www.saashub.com/best-calendar-and-scheduling-software
+  first_seen_at: 2026-11-29T02:41:26.587Z
+  last_attempted_at: 2026-11-29T02:41:26.587Z
+  last_success_at: 2026-11-29T02:41:26.587Z
+  status: success
+  items_created: 7
+  pipeline: agent-pipeline
+- url: https://www.softwaresuggest.com/appointment-scheduling-software
+  normalized_url: https://www.softwaresuggest.com/appointment-scheduling-software
+  first_seen_at: 2026-11-29T02:40:13.282Z
+  last_attempted_at: 2026-11-29T02:40:13.282Z
+  last_success_at: 2026-11-29T02:40:13.282Z
+  status: success
+  items_created: 3
+  pipeline: agent-pipeline
+- url: https://zapier.com/blog/best-appointment-scheduling-apps/
+  normalized_url: https://zapier.com/blog/best-appointment-scheduling-apps
+  first_seen_at: 2026-11-29T02:39:34.214Z
+  last_attempted_at: 2026-11-29T02:39:34.214Z
+  last_success_at: 2026-11-29T02:39:34.214Z
+  status: success
+  items_created: 3
+  pipeline: agent-pipeline
+- url: https://zcal.co
+  normalized_url: https://zcal.co/
+  first_seen_at: 2026-11-29T02:46:55.242Z
+  last_attempted_at: 2026-11-29T02:46:55.242Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://zcal.co"

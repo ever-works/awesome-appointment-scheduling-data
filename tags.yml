@@ -1,60 +1,138 @@
 - id: scheduling-links
-  name: "Scheduling Links"
+  name: Scheduling Links
 - id: freemium
-  name: "Freemium"
+  name: Freemium
 - id: api
-  name: "API"
+  name: API
 - id: team-scheduling
-  name: "Team Scheduling"
+  name: Team Scheduling
 - id: open-source
-  name: "Open Source"
+  name: Open Source
 - id: self-hosted
-  name: "Self-Hosted"
+  name: Self Hosted
 - id: calendar-overlay
-  name: "Calendar Overlay"
+  name: Calendar Overlay
 - id: service-booking
-  name: "Service Booking"
+  name: Service Booking
 - id: paid
-  name: "Paid"
+  name: Paid
 - id: client-self-booking
-  name: "Client Self-Booking"
+  name: Client Self-Booking
 - id: payments
-  name: "Payments"
+  name: Payments
 - id: group-polling
-  name: "Group Polling"
+  name: Group Polling
 - id: team-availability
-  name: "Team Availability"
+  name: Team Availability
 - id: calendar-sync
-  name: "Calendar Sync"
+  name: Calendar Sync
 - id: appointment-reminders
-  name: "Appointment Reminders"
+  name: Appointment Reminders
 - id: client-app
-  name: "Client App"
+  name: Client App
 - id: pos
-  name: "POS"
+  name: POS
 - id: php
-  name: "PHP"
+  name: PHP
 - id: scheduling-apis
-  name: "Scheduling APIs"
+  name: Scheduling APIs
 - id: embeddable
-  name: "Embeddable"
+  name: Embeddable
 - id: lead-routing
-  name: "Lead Routing"
+  name: Lead Routing
 - id: sms-reminders
-  name: "SMS Reminders"
+  name: SMS Reminders
 - id: online-payments
-  name: "Online Payments"
+  name: Online Payments
 - id: tours-and-classes
-  name: "Tours and Classes"
+  name: Tours and Classes
 - id: crm-integration
-  name: "CRM Integration"
+  name: CRM Integration
 - id: team-and-round-robin
-  name: "Team & Round-Robin"
+  name: Team & Round-Robin
 - id: enterprise
-  name: "Enterprise"
+  name: Enterprise
 - id: ai-calendar-assistants
-  name: "AI Calendar Assistants"
+  name: AI Calendar Assistants
 - id: ai-powered
-  name: "AI-Powered"
+  name: AI-Powered
 - id: google-calendar
-  name: "Google Calendar"
+  name: Google Calendar
+- id: gpl-30
+  name: GPL 3.0
+- id: event-ticketing
+  name: Event Ticketing
+- id: agpl-30
+  name: AGPL 3.0
+- id: qr-check-in
+  name: QR Check In
+- id: free-plan
+  name: Free Plan
+- id: cloud-based
+  name: Cloud Based
+- id: analytics
+  name: Analytics
+- id: cross-platform
+  name: Cross Platform
+- id: natural-language-parsing
+  name: Natural Language Parsing
+- id: macos
+  name: MacOS
+- id: ios
+  name: IOS
+- id: calendar-app
+  name: Calendar App
+- id: google-ecosystem
+  name: Google Ecosystem
+- id: resource-scheduling
+  name: Resource Scheduling
+- id: gdpr-compliant
+  name: GDPR Compliant
+- id: eu-hosting
+  name: EU Hosting
+- id: video-conferencing
+  name: Video Conferencing
+- id: task-management
+  name: Task Management
+- id: time-blocking
+  name: Time Blocking
+- id: mit
+  name: MIT
+- id: conference-management
+  name: Conference Management
+- id: assembly-system
+  name: Assembly System
+- id: osl-30
+  name: OSL 3.0
+- id: hotel-reservation
+  name: Hotel Reservation
+- id: booking-engine
+  name: Booking Engine
+- id: date-polling
+  name: Date Polling
+- id: doodle-alternative
+  name: Doodle Alternative
+- id: desk-booking
+  name: Desk Booking
+- id: room-reservation
+  name: Room Reservation
+- id: healthcare
+  name: Healthcare
+- id: telehealth
+  name: Telehealth
+- id: mobile
+  name: Mobile
+- id: deep-work
+  name: Deep Work
+- id: collaboration
+  name: Collaboration
+- id: sms
+  name: SMS
+- id: speed
+  name: Speed
+- id: remote-work
+  name: Remote Work
+- id: waitlist
+  name: Waitlist
+- id: resource-management
+  name: Resource Management
