@@ -1,0 +1,13 @@
+name: "Rimal Studio Booking"
+description: "Rimal Studio Booking is an open-source (MIT) appointment booking and scheduling system with a bilingual Arabic/English interface. It can be self-hosted for free, with hosted subscriptions starting at $30/month."
+source_url: "https://booking-web-nza4.onrender.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "booking"
+  - "appointment-scheduling"
+  - "bilingual"
+icon_url: "https://icons.duckduckgo.com/ip3/booking-web-nza4.onrender.com.ico"
+markdown: "## Pricing\n\nSelf-hosted: free (MIT license). Hosted subscriptions: starting at $30/month.\n\n## Links\n\n- Website: <https://booking-web-nza4.onrender.com/>\n- Repository: <https://github.com/Anas379110/Online-Booking-and-Appointments-System>\n\nLicense: MIT.\n"
+updated_at: "2026-12-10 17:55"
